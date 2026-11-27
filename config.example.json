@@ -1,0 +1,16 @@
+{
+  "node_name": "Oracle-Node-1",
+  "role": "master",
+  "telegram_token": "YOUR_TELEGRAM_BOT_TOKEN",
+  "chat_id": 123456789,
+  "abuseipdb_key": "YOUR_ABUSEIPDB_API_KEY",
+  "cluster_secret": "CHANGE_ME_STRONG_RANDOM_SECRET",
+  "cluster_port": 7777,
+  "ban_threshold": 3,
+  "abuse_ban_score": 80,
+  "db_path": "/opt/aegis-soar/incidents.db",
+  "fim_paths": [
+    "/etc/passwd",
+    "/etc/ssh/sshd_config"
+  ]
+}

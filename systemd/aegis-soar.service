@@ -1,0 +1,15 @@
+[Unit]
+Description=Aegis-SOAR Multi-Node Security Sentinel
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/aegis-soar
+Environment="AEGIS_CONFIG_PATH=/opt/aegis-soar/config.json"
+ExecStart=/opt/aegis-soar/venv/bin/python /opt/aegis-soar/aegis_soar.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+# Secrets & Runtime Databases
+config.json
+*.db
+*.db-shm
+*.db-wal
+.env
+*.log
+
+# Python Artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
